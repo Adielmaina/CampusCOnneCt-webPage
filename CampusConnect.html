@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMpusConnecT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="c:\Users\Mimi\Downloads\University campus logo design template Stock Vector _ Adobe Stock _ Education logo design, Design school logo, Education logo.jfif" alt="CAMpusConnecT Logo" class="logo">
+                <div class="header-text">
+                    <h1>CAMpusConnecT</h1>
+                    <p class="tagline">Your Campus Community Hub</p>
+                </div>
+            </div>
+        </div>
+        
+        <nav>
+            <ul>
+                <li><a href="#slider">Gallery</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#clubs">Clubs</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#register" class="register-btn">Register Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Slideshow Section -->
+        <section id="slider" class="slideshow-section">
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="web pics/campus field.jfif" alt="Campus Field">
+                    <div class="slide-caption">Welcome to Our Campus</div>
+                </div>
+                <div class="slide fade">
+                    <img src="web pics/cc img.jfif" alt="Campus Center">
+                    <div class="slide-caption">Connect with Your Community</div>
+                </div>
+                
+                <a class="slide-control prev" onclick="changeSlide(-1)">❮</a>
+                <a class="slide-control next" onclick="changeSlide(1)">❯</a>
+            </div>
+            
+            <div class="dots-container">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="content-section">
+            <div class="section-header">
+                <h2>📅 Events</h2>
+            </div>
+            <p>Stay updated with the latest events happening on campus. From workshops to social gatherings, find out what's going on!</p>
+            <ul class="feature-list">
+                <li>Weekly campus workshops</li>
+                <li>Sports tournaments</li>
+                <li>Cultural festivals</li>
+                <li>Networking events</li>
+            </ul>
+        </section>
+
+        <!-- Clubs Section -->
+        <section id="clubs" class="content-section">
+            <div class="section-header">
+                <h2>🎭 Clubs & Organizations</h2>
+            </div>
+            <p>Discover various clubs and organizations you can join to enhance your campus experience and meet new people.</p>
+            <ul class="feature-list">
+                <li>Academic Clubs</li>
+                <li>Arts & Culture</li>
+                <li>Sports & Recreation</li>
+                <li>Volunteering Groups</li>
+            </ul>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="content-section">
+            <div class="section-header">
+                <h2>📚 Resources</h2>
+            </div>
+            <p>Access important resources such as academic support, counseling services, and campus facilities information.</p>
+            <ul class="feature-list">
+                <li>Academic Support Centers</li>
+                <li>Mental Health Services</li>
+                <li>Library Access</li>
+                <li>Campus Facilities Guide</li>
+            </ul>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="register" class="content-section register-section">
+            <div class="section-header">
+                <h2>✨ Join Our Community</h2>
+            </div>
+            <form class="registration-form" onsubmit="handleRegister(event)">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Student ID or Department">
+                </div>
+                <button type="submit" class="submit-btn">Register Now</button>
+            </form>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <div class="section-header">
+                <h2>💬 Contact Us</h2>
+            </div>
+            <p>If you have any questions or need assistance, feel free to reach out to us.</p>
+            <p class="contact-info">
+                📧 Email: <a href="mailto:adielmaina6@gmail.com">adielmaina6@gmail.com</a><br>
+                📱 Phone: +254 790785938<br>
+                📍 Campus Office: Building A, Room 101
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 CAMpusConnecT. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
